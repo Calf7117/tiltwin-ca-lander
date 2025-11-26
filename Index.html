@@ -1,150 +1,57 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Claim Your Free Spins | TiltWin CA</title>
-
-<style>
-    body {
-        margin: 0;
-        padding: 0;
-        background: #0d0d0d;
-        color: #fff;
-        font-family: Arial, sans-serif;
-        text-align: center;
-    }
-
-    .container {
-        max-width: 420px;
-        margin: auto;
-        padding: 25px;
-    }
-
-    .hero {
-        background: linear-gradient(145deg, #1c1c1c, #111);
-        border-radius: 14px;
-        padding: 20px;
-        margin-bottom: 25px;
-        box-shadow: 0 0 18px rgba(255, 215, 0, 0.2);
-    }
-
-    .hero h1 {
-        font-size: 26px;
-        font-weight: bold;
-        margin: 0;
-        background: linear-gradient(90deg, #FFD700, #FF8C00);
-        -webkit-background-clip: text;
-        color: transparent;
-    }
-
-    .sub {
-        font-size: 18px;
-        margin-top: 10px;
-        opacity: 0.9;
-    }
-
-    .input-box {
-        margin-top: 25px;
-        background: #1b1b1b;
-        padding: 16px;
-        border-radius: 8px;
-        display: flex;
-        flex-direction: column;
-        gap: 12px;
-    }
-
-    input {
-        padding: 14px;
-        border-radius: 8px;
-        border: none;
-        outline: none;
-        font-size: 16px;
-    }
-
-    .cta {
-        padding: 14px;
-        font-size: 18px;
-        font-weight: bold;
-        color: #111;
-        border-radius: 8px;
-        border: none;
-        cursor: pointer;
-        background: linear-gradient(90deg, #FFD700, #FF8C00);
-        box-shadow: 0 0 10px rgba(255, 165, 0, 0.5);
-    }
-
-    .trust {
-        margin-top: 15px;
-        font-size: 12px;
-        color: #bbb;
-        display: flex;
-        align-items: center;
-        gap: 8px;
-    }
-
-    .trust input {
-        width: 18px;
-        height: 18px;
-    }
-
-    .footer {
-        margin-top: 25px;
-        font-size: 11px;
-        color: #777;
-    }
-</style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Are Your Nails Showing Hidden Fungus?</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; padding: 0; background: #fff; color: #333; }
+    .container { max-width: 600px; margin: 0 auto; padding: 20px; }
+    h1, h2 { text-align: center; }
+    button { width: 100%; margin: 10px 0; padding: 15px; font-size: 16px; background: #198754; color: #fff; border: none; border-radius: 5px; cursor: pointer; }
+    .question { display: none; }
+    .active { display: block; }
+    .result { display: none; text-align: center; }
+    .result button { background-color: #E91E63; }
+    .logo { text-align: center; margin-bottom: 20px; }
+  </style>
 </head>
-
 <body>
-
-<div class="container">
-
-    <div class="hero">
-        <h1>UP TO $1000 + 200 FREE SPINS</h1>
-        <p class="sub">Exclusive Welcome Pack</p>
+  <div class="container">
+    <div class="logo">
+      <h1>🦶 Could Nail Fungus Be Taking Over?</h1>
+    </div>
+    <div id="q1" class="question active">
+      <h2>Have your toenails become yellow or brittle recently?</h2>
+      <button onclick="next('q1','q2')">Yes</button>
+      <button onclick="next('q1','q2')">No</button>
+    </div>
+    <div id="q2" class="question">
+      <h2>Do you experience itching or foul smell from your feet?</h2>
+      <button onclick="next('q2','q3')">Yes</button>
+      <button onclick="next('q2','q3')">No</button>
+    </div>
+    <div id="q3" class="question">
+      <h2>Have creams or sprays failed to fully fix the problem?</h2>
+      <button onclick="next('q3','result')">Yes</button>
+      <button onclick="next('q3','result')">No</button>
     </div>
 
-    <div class="input-box">
-        <input type="email" id="email" placeholder="Please enter your email" required>
-
-        <button class="cta" onclick="redirect()">
-            CLAIM IT!
-        </button>
-
-        <div class="trust">
-            <input type="checkbox" id="consent" required>
-            <label for="consent">
-                I'm over 18 and accept Terms & Conditions, Privacy Policy, and updates about offers.
-            </label>
-        </div>
+    <div id="result" class="result">
+      <h2>⚠️ You May Be Dealing with Anti-Fungal Resistance!</h2>
+      <p>A team of researchers recently discovered a formula that protects your nails and skin using <strong>powerful oils like Lavender, Tea Tree, and Aloe Vera</strong>.</p>
+      <p>Thousands have already reversed damaged toenails and unpredictable foot odor — naturally.</p>
+      <a href="https://www.checkout-ds24.com/redir/533765/Princecalf/" target="_blank">
+        <button>👉 Show Me the Natural Solution</button>
+      </a>
     </div>
+  </div>
 
-    <div class="footer">
-        *No deposit required to register. Terms apply.
-    </div>
-
-</div>
-
-<script>
-function redirect() {
-    const email = document.getElementById("email").value.trim();
-    const consent = document.getElementById("consent").checked;
-
-    if (!email) {
-        alert("Please enter your email.");
-        return;
+  <script>
+    function next(currentId, nextId) {
+      document.getElementById(currentId).classList.remove("active");
+      document.getElementById(nextId).classList.add("active");
     }
-
-    if (!consent) {
-        alert("Please accept the terms.");
-        return;
-    }
-
-    // Replace this with your offer link:
-    window.location.href = "YOUR_MOBIDEA_CA_OFFER_LINK";
-}
-</script>
-
+  </script>
 </body>
 </html>
